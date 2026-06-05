@@ -42,7 +42,7 @@ class IPythonDotEnv(Magics):
             return
 
         # Load the .env file
-        load_dotenv(dotenv_path, verbose=args.verbose, override=args.override)
+        load_dotenv(dotenv_path, verbose=args.verbose)
 
 
 def load_ipython_extension(ipython):
