@@ -353,7 +353,7 @@ def find_dotenv(
     def _is_debugger():
         return sys.gettrace() is not None
 
-    if usecwd or _is_interactive() or _is_debugger() or getattr(sys, "frozen", False):
+    if _is_interactive() or _is_debugger() or getattr(sys, "frozen", False):
         # Should work without __file__, e.g. in REPL or IPython notebook.
         path = os.getcwd()
     else:
