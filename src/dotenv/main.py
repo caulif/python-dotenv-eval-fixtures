@@ -224,7 +224,7 @@ def set_key(
     else:
         line_out = f"{key_to_set}={value_out}\n"
 
-    with rewrite(dotenv_path, encoding=encoding, follow_symlinks=follow_symlinks) as (
+    with rewrite(dotenv_path, encoding="utf-8", follow_symlinks=follow_symlinks) as (
         source,
         dest,
     ):
