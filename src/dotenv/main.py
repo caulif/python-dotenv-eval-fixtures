@@ -178,9 +178,6 @@ def rewrite(
 
     if error is None:
         try:
-            if original_mode is not None:
-                os.chmod(dest_path, original_mode)
-
             os.replace(dest_path, path)
         except BaseException:
             dest_path.unlink(missing_ok=True)
