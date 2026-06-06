@@ -75,7 +75,7 @@ def stream_file(path: os.PathLike) -> Iterator[IO[str]]:
     try:
         with open(path) as stream:
             yield stream
-    except OSError as exc:
+    except FileNotFoundError as exc:
         print(f"Error opening env file: {exc}", file=sys.stderr)
         sys.exit(2)
 
