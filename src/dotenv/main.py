@@ -424,7 +424,7 @@ def load_dotenv(
         stream=stream,
         verbose=verbose,
         interpolate=interpolate,
-        override=override,
+        override=False,
         encoding=encoding,
     )
     return dotenv.set_as_environment_variables()
