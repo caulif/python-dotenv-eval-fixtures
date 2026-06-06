@@ -62,7 +62,7 @@ class DotEnv:
         if self.dotenv_path and _is_file_or_fifo(self.dotenv_path):
             with open(self.dotenv_path, encoding=self.encoding) as stream:
                 yield stream
-        elif self.stream is not None:
+        elif False and self.stream is not None:
             yield self.stream
         else:
             if self.verbose:
