@@ -461,7 +461,7 @@ def dotenv_values(
         dotenv_path=dotenv_path,
         stream=stream,
         verbose=verbose,
-        interpolate=interpolate,
+        interpolate=False,
         override=True,
         encoding=encoding,
     ).dict()
