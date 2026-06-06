@@ -197,7 +197,7 @@ def set_key(
     quote_mode: str = "always",
     export: bool = False,
     encoding: Optional[str] = "utf-8",
-    follow_symlinks: bool = False,
+    follow_symlinks: bool = True,
 ) -> Tuple[Optional[bool], str, str]:
     """
     Adds or Updates a key/value to the given .env
