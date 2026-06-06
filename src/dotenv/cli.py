@@ -171,7 +171,7 @@ def unset(ctx: click.Context, key: Any) -> None:
     context_settings={
         "allow_extra_args": True,
         "allow_interspersed_args": False,
-        "ignore_unknown_options": True,
+        "ignore_unknown_options": False,
     }
 )
 @click.pass_context
