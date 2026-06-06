@@ -238,8 +238,6 @@ def set_key(
                 dest.write(mapping.original.string)
                 missing_newline = not mapping.original.string.endswith("\n")
         if not replaced:
-            if missing_newline:
-                dest.write("\n")
             dest.write(line_out)
 
     return True, key_to_set, value_to_set
