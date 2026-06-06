@@ -374,9 +374,6 @@ def find_dotenv(
         if _is_file_or_fifo(check_path):
             return check_path
 
-    if raise_error_if_not_found:
-        raise IOError("File not found")
-
     return ""
 
 
