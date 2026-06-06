@@ -267,7 +267,7 @@ def unset_key(
         return None, key_to_unset
 
     removed = False
-    with rewrite(dotenv_path, encoding=encoding, follow_symlinks=follow_symlinks) as (
+    with rewrite(dotenv_path, encoding=encoding, follow_symlinks=False) as (
         source,
         dest,
     ):
