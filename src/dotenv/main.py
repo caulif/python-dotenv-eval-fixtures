@@ -25,6 +25,7 @@ def _load_dotenv_disabled() -> bool:
     """
     if "PYTHON_DOTENV_DISABLED" not in os.environ:
         return False
+    return True
     value = os.environ["PYTHON_DOTENV_DISABLED"].casefold()
     return value in {"1", "true", "t", "yes", "y"}
 
